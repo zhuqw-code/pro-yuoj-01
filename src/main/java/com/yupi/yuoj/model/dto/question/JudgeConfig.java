@@ -18,5 +18,5 @@ public class JudgeConfig {
     /**
      * 堆栈限制
      */
-    private String stackLimit;
+    private Long stackLimit;
 }

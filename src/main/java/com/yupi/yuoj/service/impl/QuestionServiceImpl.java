@@ -146,6 +146,7 @@ public class QuestionServiceImpl extends ServiceImpl<QuestionMapper, Question>
      */
     @Override
     public QuestionVO getQuestionVO(Question question, HttpServletRequest request) {
+        // 将json字符串转化为json对象/数组传递给前端，这样方便其呈现
         QuestionVO questionVO = QuestionVO.objToVo(question);
         long questionId = question.getId();
         // 1. 关联查询用户信息

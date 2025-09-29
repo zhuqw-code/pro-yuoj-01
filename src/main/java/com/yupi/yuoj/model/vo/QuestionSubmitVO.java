@@ -1,19 +1,13 @@
 package com.yupi.yuoj.model.vo;
 
 import cn.hutool.json.JSONUtil;
-import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
-import com.baomidou.mybatisplus.annotation.TableId;
-import com.yupi.yuoj.common.PageRequest;
-import com.yupi.yuoj.model.dto.question.JudgeConfig;
-import com.yupi.yuoj.model.dto.questionsubmit.JudgeInfo;
-import com.yupi.yuoj.model.entity.Question;
+import com.yupi.yuoj.judge.codesandbox.model.JudgeInfo;
 import com.yupi.yuoj.model.entity.QuestionSubmit;
 import lombok.Data;
 import org.springframework.beans.BeanUtils;
 
 import java.util.Date;
-import java.util.List;
 
 @Data
 public class QuestionSubmitVO {
@@ -63,7 +57,7 @@ public class QuestionSubmitVO {
     private Date updateTime;
 
     /**
-     *  提交者信息
+     * 提交者信息
      */
     private UserVO userVO;
 
